@@ -8,13 +8,13 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
-![Home screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Home screen")
-![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
-![User screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "User screen")
-![Room screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room screen")
-![Room info screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room info screen")
-![Drawer](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Drawer")
-![Message](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Message")
+![Home screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Home screen"){ width=50% }
+![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen"){ width=50% }
+![User screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "User screen"){ width=50% }
+![Room screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room screen"){ width=50% }
+![Room info screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room info screen"){ width=50% }
+![Drawer](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Drawer"){ width=50% }
+![Message](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Message"){ width=50% }
 
 ## Features
 * Features 1
