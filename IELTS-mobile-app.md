@@ -8,16 +8,20 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
-![Home screen](screenshots/home.png "Home screen")
-![Search rooms screen](screenshots/search_rooms.png "Search rooms screen")
-![User screen](screenshots/user_screen.png "User screen")
-![Room screen](screenshots/room.png "Room screen")
-![Room info screen](screenshots/room_info_screen.png "Room info screen")
-![Drawer](screenshots/drawer.png "Drawer")
-![Message](screenshots/message.png "Message")
+![Home screen](ielts-app/screenshots/IMG_0563.PNG "Home screen")
+![Search rooms screen](ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
+![User screen](ielts-app/screenshots/IMG_0563.PNG "User screen")
+![Room screen](ielts-app/screenshots/IMG_0563.PNG "Room screen")
+![Room info screen](ielts-app/screenshots/IMG_0563.PNG "Room info screen")
+![Drawer](ielts-app/screenshots/IMG_0563.PNG "Drawer")
+![Message](ielts-app/screenshots/IMG_0563.PNG "Message")
 
 ## Features
-See [Roadmap](https://github.com/terrysahaidak/project/issues/5).
+* Features 1
+* Features 2
+* Features 3
+* Features 4
+* Features 5
 
 ## Technical stack
 - [React Native](https://facebook.github.io/react-native/)
