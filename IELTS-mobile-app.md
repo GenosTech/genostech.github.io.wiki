@@ -8,13 +8,13 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
-![Home screen](ielts-app/screenshots/IMG_0563.PNG "Home screen")
-![Search rooms screen](/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
-![User screen](ielts-app/screenshots/IMG_0563.PNG "User screen")
-![Room screen](ielts-app/screenshots/IMG_0563.PNG "Room screen")
-![Room info screen](ielts-app/screenshots/IMG_0563.PNG "Room info screen")
-![Drawer](ielts-app/screenshots/IMG_0563.PNG "Drawer")
-![Message](ielts-app/screenshots/IMG_0563.PNG "Message")
+![Home screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Home screen")
+![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
+![User screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "User screen")
+![Room screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room screen")
+![Room info screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room info screen")
+![Drawer](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Drawer")
+![Message](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Message")
 
 ## Features
 * Features 1
