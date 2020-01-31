@@ -8,6 +8,7 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
+<img src="https://genostech.github.io/ielts-app/screenshots/poster.png"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/IMG_0564.PNG" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/IMG_0565.PNG" width="200"/>
