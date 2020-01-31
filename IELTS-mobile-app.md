@@ -9,7 +9,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
 ![Home screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG =250x250 "Home screen")
-![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen"| width=100)
+![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
 ![User screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "User screen"){ width=50% }
 ![Room screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room screen"){ width=50% }
 ![Room info screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room info screen"){ width=50% }
