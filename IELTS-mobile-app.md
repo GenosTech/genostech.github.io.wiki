@@ -8,7 +8,7 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
-<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG" width="200" height="400" />
+<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG" data-canonical-src="https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG" width="200" height="400" />
 ![Search rooms screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Search rooms screen")
 ![User screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "User screen"){ width=50% }
 ![Room screen](https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG "Room screen"){ width=50% }
