@@ -25,7 +25,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 [Preview - IELTS forecast mobile app by React Native](https://youtu.be/D2MzYtPHvgE)
 
 ## Features (With respect to IELTS Speaking Test)
-* Listing forecasted questions in the selected quarter
+* Listing forecasted questions in a selected quarter
 * Listing forecasted quarters on a modal
 * Display details of a test sample with TEXT-TO-SPEECH feature allowing users hear sample answers in English.
 * Listing speaking topics
