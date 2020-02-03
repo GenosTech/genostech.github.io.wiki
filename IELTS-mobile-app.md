@@ -15,13 +15,11 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 <img src="https://genostech.github.io/ielts-app/screenshots/forecast_modal.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/sample_detail.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/topics.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/sample_questions.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/lesson_detail.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/lesson_search.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/lessons.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/about_us.png" width="200"/>
-
-
-
 
 ## Features
 * Features 1
