@@ -40,6 +40,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
 - [react-native-admob](https://github.com/sbugert/react-native-admob/)
 - [NativeBase](https://nativebase.io/)
+- [Ignite](https://github.com/infinitered/ignite/)
 ## Installation
 Once you have obtained the source code, run `npm install` inside the directory, then you need to create `local.js` file inside `app` directory with following content:
 
