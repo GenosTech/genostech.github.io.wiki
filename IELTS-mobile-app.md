@@ -27,7 +27,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 ## Features (With respect to IELTS Speaking Test)
 * Listing forecasted questions in a selected quarter
 * Listing forecasted quarters on a modal
-* Displaying details of a test sample with TEXT-TO-SPEECH feature allowing users hear sample answers in English.
+* Displaying details of a test sample with TEXT-TO-SPEECH feature allowing users to hear sample answers in English.
 * Listing speaking topics
 * Listing sample questions in each topics 
 * Displaying details of a sample
@@ -47,7 +47,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [NativeBase](https://nativebase.io/)
 - [Ignite - CLI for React Native](https://github.com/infinitered/ignite/)
 ## Installation
-Once you have obtained the source code, run `npm install` inside the directory, then you need to create `local.js` file inside `app` directory with following content:
+Once you have obtained the source code, run `npm install` inside the directory.
 
 ```
 export const CLIENT_ID = 'oauth key'
@@ -61,4 +61,4 @@ Each of the fields you can get [here](https://developer.gitter.im/apps).
 - [Setting up React Native](https://facebook.github.io/react-native/docs/getting-started.html)
 - [Running app on Android Device](https://facebook.github.io/react-native/docs/running-on-device-android.html)
 - [Running app on iOS Device](https://facebook.github.io/react-native/docs/running-on-device-ios.html)
-To run GitterMobile on iOS you need to open `ios/gittermobile.xcworkspace` instead of `ios/gittermobile.xcodeproj` in Xcode.
+To run Ielts on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
