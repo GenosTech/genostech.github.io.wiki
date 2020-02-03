@@ -35,6 +35,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [React Native](https://facebook.github.io/react-native/)
 - [Redux](http://redux.js.org/)
 - [Redux-Saga](https://redux-saga.js.org/)
+- [react-native-tts](https://github.com/ak1394/react-native-tts)
 - [react-native-navigation](https://github.com/wix/react-native-navigation)
 - [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
 - [react-native-admob](https://github.com/sbugert/react-native-admob/)
