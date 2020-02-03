@@ -24,12 +24,16 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 ### Video demo
 [Preview - IELTS forecast mobile app by React Native](https://youtu.be/D2MzYtPHvgE)
 
-## Features
-* Features 1
-* Features 2
-* Features 3
-* Features 4
-* Features 5
+## Features (With respect to IELTS Speaking Test)
+* Listing forecasted questions in the selected quarter
+* Listing forecasted quarters on a modal
+* Display details of a test sample with TEXT-TO-SPEECH feature allowing users hear sample answers in English.
+* Listing speaking topics
+* Listing sample questions in each topics 
+* Displaying details of a sample
+* Listing lessons
+* Display details of a lesson in webview. Content of a lesson therefore can be written in rich-text format.
+* Display about us pages including information and relevant links
 
 ## Technical stack
 - [React Native](https://facebook.github.io/react-native/)
@@ -39,6 +43,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [react-native-navigation](https://github.com/wix/react-native-navigation)
 - [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
 - [react-native-admob](https://github.com/sbugert/react-native-admob/)
+- [Webview] (https://facebook.github.io/react-native/docs/webview.html)
 - [NativeBase](https://nativebase.io/)
 - [Ignite - CLI for React Native](https://github.com/infinitered/ignite/)
 ## Installation
