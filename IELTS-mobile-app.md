@@ -8,16 +8,15 @@
 Go to the (https://codecanyon.net) to download the latest available apk.
 
 ## App preview
-<img src="https://genostech.github.io/ielts-app/screenshots/poster.png" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0563.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0564.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0565.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0566.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0567.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0568.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0569.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0570.PNG" width="200"/>
-<img src="https://genostech.github.io/ielts-app/screenshots/IMG_0571.PNG" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/sidebar.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/selected_forecast.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/selected_forecast_2.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/about_us.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/forecast_modal.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/lesson_detail.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/lesson_search.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/lessons.png" width="200"/>
+<img src="https://genostech.github.io/ielts-app/screenshots/sample_detail.png" width="200"/>
 
 ## Features
 * Features 1
