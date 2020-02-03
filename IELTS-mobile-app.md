@@ -42,7 +42,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [react-native-transformable-image](https://github.com/terrysahaidak/react-native-transformable-image)
 
 ## Installation
-Once you have downloaded or cloned this repository, run `npm install` inside the directory, then you need to create `local.js` file inside `app` directory with following content:
+Once you have obtained the source code, run `npm install` inside the directory, then you need to create `local.js` file inside `app` directory with following content:
 
 ```
 export const CLIENT_ID = 'oauth key'
