@@ -67,13 +67,12 @@ $ pod install
 ```
 
 ## Usage
-To run Ielts on android, run 
+To run IeltsApp on android, run 
 ```
 $ react-native run-android
 ```
 
-To run Ielts on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
+To run IeltsApp on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
 
 More references on how to run app on different platforms
-- [Running app on Android Device](https://facebook.github.io/react-native/docs/running-on-device-android.html)
-- [Running app on iOS Device](https://facebook.github.io/react-native/docs/running-on-device-ios.html)
+- [Running app on on different platforms](https://facebook.github.io/react-native/docs/0.59/getting-started)
