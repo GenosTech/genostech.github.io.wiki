@@ -32,7 +32,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 ## Features (With respect to IELTS Speaking Test)
 * Listing forecasted questions in a selected quarter
 * Listing forecasted quarters on a modal
-* Displaying details of a test sample with TEXT-TO-SPEECH feature allowing users to hear sample answers in English.
+* Displaying details of a test sample with **TEXT-TO-SPEECH** feature allowing users to hear sample answers in English.
 * Listing speaking topics
 * Listing sample questions in each topics 
 * Displaying details of a sample
