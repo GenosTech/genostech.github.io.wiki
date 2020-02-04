@@ -64,9 +64,9 @@ $ react-native link
 For iOS, there is one more step. In the `ios/` directory run:
 ```
 $ pod install
+```
 
 ## Usage
-```
 To run Ielts on android, run 
 ```
 $ react-native run-android
