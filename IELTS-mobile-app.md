@@ -71,8 +71,9 @@ To run IeltsApp on android, run
 ```
 $ react-native run-android
 ```
+To run IeltsApp on iOS
 ```
-To run IeltsApp on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
+You need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
 ```
 More references on how to run app on different platforms
 - [Running app on on different platforms](https://facebook.github.io/react-native/docs/0.59/getting-started)
