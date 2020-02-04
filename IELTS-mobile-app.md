@@ -2,12 +2,12 @@
 [What is IELTS?](https://takeielts.britishcouncil.org/take-ielts/what-ielts)
 
 [![Gitter](https://badges.gitter.im/ieltsmobile/community.svg)](https://gitter.im/ieltsmobile/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-> Forecasting questions that are likely appear in a IELTS on a quarter basis is a popular activity of all IELTS taker all over the world. 
+> Questions happening in recent IELTS tests have tendency to appear again in the later IELTS tests. Knowing this fact, over the time, _**IELTS quarterly forecasting**_ comes to become a popular activity by all IELTS takers around the world.
 
-> Questions happening in recent IELTS tests have tendency to appear again in the later ielts tests. Based on fact, many IELTS training centers provides their students with 
+> To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module), users can use this IELTS forecast app to practice the provided topics by the app at home before sitting the IELTS test. The app's content staffs will therefore have to update these sample questions/topics frequently for the app.
 
-> This app is used to provide IELTS taker with a frequently updated collection of speaking samples that are likely to happen in 
-> To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module),  can practice these topics at home before sitting the IELTS Speaking/Writing test. We will try to update these topics weekly.
+> This IELTS Forecast app is dedicated to IELTS **Speaking Skill** only. It also includes other features to help users well prepared before their IETLS tests. Checkout the feature list below.
+
 
 ## Download
 Go to the (https://codecanyon.net) to download the latest available apk.
