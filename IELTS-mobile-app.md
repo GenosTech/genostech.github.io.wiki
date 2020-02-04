@@ -6,8 +6,7 @@
 
 > To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module), users can use this IELTS forecast app to practice the provided topics by the app at home before sitting the IELTS test. The app's content staffs will therefore have to update these sample questions/topics frequently for users to access them through the app.
 
-> This IELTS Forecast app is dedicated to IELTS **Speaking Skill** only. It also includes other features to help users well prepared before their IETLS tests. Checkout the [feature list](#features-with-respect-to-ielts-speaking-test) below.
-
+> This IELTS Forecast app is dedicated to IELTS **Speaking Skill** only. It also includes other [features](#features-with-respect-to-ielts-speaking-test) to help users well prepared before their IETLS tests.
 
 ## Download
 Go to the (https://codecanyon.net) to download the latest available apk.
