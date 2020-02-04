@@ -56,21 +56,22 @@ $ npm install
 #### 2. Link native dependencies
 React Native modules that include native Objective-C, Swift, Java, or Kotlin code have to be "linked" so that the compiler knows to include them in the app.
 
+#### 3. Link native dependencies
 ```
 $ react-native link
 ```
 
-iOS:
-
-In the `ios/` directory run
+For iOS, there is one more step. In the `ios/` directory run:
 ```
 $ pod install
 ```
+To run Ielts on android, run 
+```
+$ react-native run-android
+```
 
-Each of the fields you can get [here](https://developer.gitter.im/apps).
+To run Ielts on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
 
-## Usage
-- [Setting up React Native](https://facebook.github.io/react-native/docs/getting-started.html)
+More references on how to run app on different platforms
 - [Running app on Android Device](https://facebook.github.io/react-native/docs/running-on-device-android.html)
 - [Running app on iOS Device](https://facebook.github.io/react-native/docs/running-on-device-ios.html)
-To run Ielts on iOS you need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
