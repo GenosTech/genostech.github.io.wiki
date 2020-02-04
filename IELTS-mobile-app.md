@@ -47,12 +47,24 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [NativeBase](https://nativebase.io/)
 - [Ignite - CLI for React Native](https://github.com/infinitered/ignite/)
 ## Installation
-Once you have obtained the source code, run `npm install` inside the directory.
+#### 1. Install your dependencies
 
 ```
-export const CLIENT_ID = 'oauth key'
-export const CLIENT_SECRET = 'oauth secret'
-export const REDIRECT_URI = 'redirect url'
+$ npm install
+```
+
+#### 2. Link native dependencies
+React Native modules that include native Objective-C, Swift, Java, or Kotlin code have to be "linked" so that the compiler knows to include them in the app.
+
+```
+$ react-native link
+```
+
+iOS:
+
+In the `ios/` directory run
+```
+$ pod install
 ```
 
 Each of the fields you can get [here](https://developer.gitter.im/apps).
