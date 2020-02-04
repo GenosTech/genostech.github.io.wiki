@@ -47,7 +47,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [NativeBase](https://nativebase.io/)
 - [Ignite - CLI for React Native](https://github.com/infinitered/ignite/)
 ## Installation
-#### 1. Install your dependencies
+#### 1. Install dependencies
 
 ```
 $ npm install
