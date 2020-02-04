@@ -72,18 +72,21 @@ $ pod install
 ## Usage
 The default settings in our source code use fixture (offline) data.
 
-You can try to connect the app with our dedicated backend server to use online data as changing settings like below:
+You can try to connect the app with our dedicated backend server to use online data by changing settings like below:
 
 #### In the `App/Config/DebugConfig` directory, set useFixtures to false
 
 ```
-useFixtures: true,
+useFixtures: false,
 ```
 
 #### In the `App/Config/AppConfig` directory, set apiBaseUrl as follows
 ```
 export const apiBaseUrl = 'http://157.245.148.145:8080/';
 ```
+That's it.
+
+We do not guarantee that our online api backend will always be there for demo-ing. So please use fixture in case the online server is unavailable.
 
 > For production, consider building and hosting your data on a dedicated server with backend functionalities so you can edit it.
 > Our api backend are based on this
