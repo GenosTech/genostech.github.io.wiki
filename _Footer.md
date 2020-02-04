@@ -1,1 +1,1 @@
-Happy Coding.
+People learn to code for many reasons
