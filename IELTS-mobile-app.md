@@ -88,7 +88,7 @@ That's it.
 
 We do not guarantee that our online api backend will always be there for demo-ing. So please use fixture in case the online server is unavailable.
 
-> For production, consider building and hosting your data on a dedicated server with backend functionalities so you can edit it.
+> For production, consider building and hosting your data on a dedicated server.
 > Our api backend are based on this
 > open source https://github.com/esbenp/larapi (An API-friendly fork of Laravel). You can see sample API calls as in `App/Services/Api.js`.
 >
