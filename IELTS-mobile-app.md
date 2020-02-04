@@ -43,7 +43,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 - [react-native-navigation](https://github.com/wix/react-native-navigation)
 - [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
 - [react-native-admob](https://github.com/sbugert/react-native-admob/)
-- [Webview] (https://facebook.github.io/react-native/docs/webview.html)
+- [Webview](https://facebook.github.io/react-native/docs/webview.html)
 - [NativeBase](https://nativebase.io/)
 - [Ignite - CLI for React Native](https://github.com/infinitered/ignite/)
 ## Installation
