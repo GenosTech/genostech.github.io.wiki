@@ -56,8 +56,6 @@ $ npm install
 
 #### 2. Link native dependencies
 React Native modules that include native Objective-C, Swift, Java, or Kotlin code have to be "linked" so that the compiler knows to include them in the app.
-
-#### 3. Link native dependencies
 ```
 $ react-native link
 ```
