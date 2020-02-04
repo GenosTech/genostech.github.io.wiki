@@ -1,9 +1,13 @@
 # IELTS MOBILE APP
+[What is IELTS?](https://takeielts.britishcouncil.org/take-ielts/what-ielts)
 
 [![Gitter](https://badges.gitter.im/ieltsmobile/community.svg)](https://gitter.im/ieltsmobile/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+> Forecasting questions that are likely appear in a IELTS on a quarter basis is a popular activity of all IELTS taker all over the world. 
 
-> Ielts Foreacast App for iOS and Android written in React Native.
-> To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module), you can practice these topics at home before sitting the IELTS Speaking/Writing test. We will try to update these topics weekly.
+> Questions happening in recent IELTS tests have tendency to appear again in the later ielts tests. Based on fact, many IELTS training centers provides their students with 
+
+> This app is used to provide IELTS taker with a frequently updated collection of speaking samples that are likely to happen in 
+> To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module),  can practice these topics at home before sitting the IELTS Speaking/Writing test. We will try to update these topics weekly.
 
 ## Download
 Go to the (https://codecanyon.net) to download the latest available apk.
