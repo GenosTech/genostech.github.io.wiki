@@ -3,6 +3,7 @@
 [![Gitter](https://badges.gitter.im/ieltsmobile/community.svg)](https://gitter.im/ieltsmobile/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 > Ielts Foreacast App for iOS and Android written in React Native.
+> To be well-prepared for the IELTS test (both IELTS Academic & IELTS General Training Module), you can practice these topics at home before sitting the IELTS Speaking/Writing test. We will try to update these topics weekly.
 
 ## Download
 Go to the (https://codecanyon.net) to download the latest available apk.
