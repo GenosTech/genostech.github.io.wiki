@@ -22,7 +22,7 @@ Go to the (https://codecanyon.net) to download the latest available apk.
 <img src="https://genostech.github.io/ielts-app/screenshots/lessons.png" width="200"/>
 <img src="https://genostech.github.io/ielts-app/screenshots/about_us.png" width="200"/>
 
-### Video demo
+### Demo video
 [Preview - IELTS forecast mobile app by React Native](https://youtu.be/D2MzYtPHvgE)
 
 ## Features (With respect to IELTS Speaking Test)
