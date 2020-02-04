@@ -74,26 +74,24 @@ The default settings in our source code use fixture (offline) data.
 
 You can try to connect the app with our dedicated backend server to use online data as changing settings like below:
 
-1. In the `App/Config/DebugConfig` directory, set useFixtures to false
+#### In the `App/Config/DebugConfig` directory, set useFixtures to false
 
 ```
 useFixtures: true,
 ```
 
-In the `App/Config/AppConfig` directory, set apiBaseUrl as follows
+#### In the `App/Config/AppConfig` directory, set apiBaseUrl as follows
 ```
 export const apiBaseUrl = 'http://157.245.148.145:8080/';
 ```
 
 > For production, consider building and hosting your data on a dedicated server with backend functionalities so you can edit it.
-> Client methods for calling apis defined in here are compatible with this
-> open source https://github.com/esbenp/larapi (An API-friendly fork of Laravel).
+> Our api backend are based on this
+> open source https://github.com/esbenp/larapi (An API-friendly fork of Laravel). You can see sample API calls as in `App/Services/Api.js`.
 >
 > API implementation based on this fork is generally straightforward.
 > You can find more at:
 > http://esbenp.github.io/2016/04/11/modern-rest-api-laravel-part-0/
-
-
 
 To run IeltsApp on android, run 
 ```
