@@ -8,9 +8,6 @@
 
 > This IELTS Forecast app is dedicated to IELTS **Speaking Skill** only. It also includes other [features](#features-with-respect-to-ielts-speaking-test) to help users well prepared before their IELTS tests.
 
-## Download
-Go to the (https://codecanyon.net) to download the latest available apk.
-
 ## App preview
 ### Screenshots
 <img src="https://genostech.github.io/ielts-app/screenshots/sidebar.png" width="200"/>
