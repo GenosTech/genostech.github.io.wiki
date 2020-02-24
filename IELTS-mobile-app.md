@@ -65,6 +65,10 @@ For iOS, there is one more step. In the `ios/` directory run:
 ```
 $ pod install
 ```
+For Android, we will have to convert our app to AndroidX, run:
+```
+$ npx jetify
+```
 
 ## Usage
 The default settings in our source code use fixture (offline) data.
@@ -97,9 +101,13 @@ To run IeltsApp on android, run
 ```
 $ react-native run-android
 ```
-To run IeltsApp on iOS
+To run IeltsApp on iOS, run
 ```
-You need to open `ios/IeltsApp.xcworkspace` instead of `ios/IeltsApp.xcodeproj` in Xcode.
+react-native run-ios
+```
+or
+```
+Open `ios/IeltsApp.xcworkspace` (instead of `ios/IeltsApp.xcodeproj` in Xcode).
 ```
 More references on how to run React Native app on different platforms
 - [Running app on on different platforms](https://facebook.github.io/react-native/docs/0.59/getting-started)
